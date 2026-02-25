@@ -1,19 +1,21 @@
-export const Header = () => {
+import {Link} from "react-router-dom"
+
+export const HeLinkder = () => {
     return (
         <header>
         
             <ul>
                 <li>
-                    <a href= "/">Home</a>
+                    <Link to= "/">Home</Link>
                 </li>
                  <li>
-                    <a href= "/about">About</a>
+                    <Link to = "/Linkbout">About</Link>
                 </li>
                  <li>
-                    <a href= "/contact">Contact</a>
+                    <Link to = "/contLinkct">ContLinkct</Link>
                 </li>
                  <li>
-                    <a href= "/blog">Blog</a>
+                    <Link to = "/blog">Blog</Link>
                 </li>
             </ul>
             
